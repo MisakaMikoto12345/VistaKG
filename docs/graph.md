@@ -41,7 +41,7 @@ python -m vistakg.graph.split split reviewed.jsonl -o runs/splits --sizes 1501 1
 
 ## 2. 建立本地参考库
 
-`kb` 命令接收预先关联好的百科记录。将维基百科条目、重定向页和 Wikidata 属性按实体编号合并为 JSONL，保留每个编号一条记录。此步骤的输入是规范化记录，原始 XML、SQL 转储需先自行转换。名称清单 `names.txt` 每行一个非时间实体的规范名。
+有中文维基百科 XML 和 Wikidata JSON 转储时，可直接使用[本地百科转储转换器](wiki.md)生成参考库。已有结构化资料时，`kb` 命令接收预先关联的百科记录。将维基百科条目、重定向页和 Wikidata 属性按实体编号合并为 JSONL，保留每个编号一条记录。名称清单 `names.txt` 每行一个非时间实体的规范名。
 
 ```json
 {"id":"ref-1","name":"示例研究会","type":"ORG","aliases":["示例会"],"redirects":["研究会旧名"],"description":"示例团体","image_file":"society.jpg"}

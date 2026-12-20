@@ -14,6 +14,14 @@ python -m vistakg.heats evaluate runs/smoke.pt vistakg/fixtures/units.jsonl
 
 这里使用同一份小样本检查梯度更新、模型保存、加载与指标计算。`--tiny` 使用字符哈希嵌入和双向 GRU，随机初始化，训练两轮后可能没有正预测。请勿用这组输出报告精度。正式实验需按来源划分互不重叠的训练、验证和测试集。
 
+如果希望直接查看模型预测形成的图谱，可以让轻量模型在教学样本上多训练几轮。下列演示刻意复用相同数据，以便在 CPU 上检验训练、推理、实体链接和证据回看。模型不具备可靠的泛化能力，图谱可能包含错漏。
+
+```bash
+python -m vistakg.heats train vistakg/fixtures/units.jsonl vistakg/fixtures/units.jsonl runs/teaching.pt --tiny --epochs 180 --lr 0.003 --batch-size 6 --threads 2
+python -m vistakg run vistakg/fixtures/units.jsonl --checkpoint runs/teaching.pt --trace -o runs/from_heats.json
+python -m vistakg serve --graph runs/from_heats.json --checkpoint runs/teaching.pt
+```
+
 ## 输入约定
 
 UTF-8 JSONL，每行一个文本单元。例句和对应标注如下。
