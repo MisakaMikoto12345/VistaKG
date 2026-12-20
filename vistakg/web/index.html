@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>VistaKG · 视觉增强知识图谱</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="app.css">
+  <script src="sample.js" defer></script>
+  <script src="icons.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <button class="brand" data-action="home" title="打开长征示例"><img src="logo.svg" alt="">VistaKG</button>
+  <span class="project" id="project">党史知识图谱</span><span id="mode">示例</span>
+  <div class="search">
+    <i data-i="search"></i>
+    <input id="query" autocomplete="off" placeholder="搜索实体或别名…" aria-label="搜索实体或别名">
+    <kbd>/</kbd>
+    <div id="results" class="pop" hidden></div>
+  </div>
+  <button class="btn" data-action="export" title="导出当前图谱" aria-label="导出当前图谱"><i data-i="download"></i><span>导出</span></button>
+  <button class="btn primary" data-action="build" title="构建图谱" aria-label="构建图谱"><i data-i="plus"></i><span>构建图谱</span></button>
+</header>
+<main>
+  <nav>
+    <button class="active" data-action="map"><i data-i="network"></i>图谱</button>
+    <button data-action="entities"><i data-i="layers"></i>实体</button>
+    <button data-action="evidence"><i data-i="paper"></i>证据</button>
+    <button data-action="schema"><i data-i="schema"></i>模式</button>
+    <div class="grow"></div>
+    <button data-action="help" title="使用指南"><i data-i="help"></i>帮助</button>
+    <a href="https://github.com/MisakaMikoto12345/VistaKG" rel="noreferrer" target="_blank" title="查看源代码" aria-label="GitHub"><i data-i="git"></i></a>
+  </nav>
+  <section id="stage">
+    <div class="tool">
+      <div class="view-title"><h1>关系网络</h1><span id="count"></span></div>
+      <div class="grow"></div>
+      <button class="btn floating" data-action="filter"><i data-i="filter"></i>筛选<span id="filterCount"></span></button>
+      <button class="btn floating icon" data-action="expand" title="切换全屏画布" aria-label="切换全屏画布"><i data-i="expand"></i></button>
+    </div>
+    <div id="filters" class="pop" hidden></div>
+    <svg id="map" aria-label="可缩放的知识图谱" role="group">
+      <defs><marker id="tip" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path fill="#79859f" d="M0 0 7 4 0 8 2 4Z"/></marker></defs>
+      <g id="camera"><g id="edges"></g><g id="nodes"></g></g>
+    </svg>
+    <div id="empty" hidden>没有匹配的关系 <button data-action="reset">重置筛选</button></div>
+    <div class="bottom">
+      <div id="legend"></div>
+      <div class="zoom floating">
+        <button data-action="minus" title="缩小" aria-label="缩小"><i data-i="minus"></i></button>
+        <button data-action="fit" id="scale" title="还原视图">100%</button>
+        <button data-action="plus" title="放大" aria-label="放大"><i data-i="plus"></i></button>
+        <button data-action="locate" title="定位选中实体" aria-label="定位选中实体"><i data-i="locate"></i></button>
+      </div>
+    </div>
+  </section>
+  <aside id="info" aria-label="实体与关系详情"></aside>
+</main>
+<dialog id="modal"></dialog>
+<div role="status" hidden id="toast"></div>
+<noscript>请启用 JavaScript 查看图谱。</noscript>
+</body>
+</html>

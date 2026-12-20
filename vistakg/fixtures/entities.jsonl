@@ -1,0 +1,28 @@
+{"id":"demo-01","name":"长征","type":"EVT","description":"1934 年至 1936 年，中国工农红军各主力部队进行的战略转移。沿途经历遵义会议、四渡赤水等重要历史事件。","aliases":["红军长征","二万五千里长征"]}
+{"id":"demo-02","name":"刘飞","type":"PER","description":"红四方面军长征参加者。","aliases":[]}
+{"id":"demo-03","name":"红四方面军","type":"ORG","description":"中国工农红军主力部队之一。","aliases":["中国工农红军第四方面军"]}
+{"id":"demo-04","name":"中央红军","type":"ORG","description":"参加长征的红军主力部队之一。","aliases":["红一方面军"]}
+{"id":"demo-05","name":"中国工农红军","type":"ORG","description":"土地革命战争时期的革命武装力量。","aliases":["红军"]}
+{"id":"demo-06","name":"瑞金","type":"LOC","description":"中央红军长征出发地区之一，位于江西。","aliases":[]}
+{"id":"demo-07","name":"吴起镇","type":"LOC","description":"中央红军长征抵达的陕北城镇。","aliases":[]}
+{"id":"demo-08","name":"朱德","type":"PER","description":"曾任中国工农红军总司令。","aliases":[]}
+{"id":"demo-09","name":"毛泽东","type":"PER","description":"长征参加者，《七律·长征》的作者。","aliases":[]}
+{"id":"demo-10","name":"遵义会议","type":"EVT","description":"1935 年 1 月，红军长征途中在贵州遵义举行的会议。","aliases":[]}
+{"id":"demo-11","name":"遵义","type":"LOC","description":"遵义会议的召开地，位于贵州。","aliases":["贵州遵义"]}
+{"id":"demo-12","name":"四渡赤水","type":"EVT","description":"长征途中，中央红军在赤水河流域的机动作战。","aliases":[]}
+{"id":"demo-13","name":"赤水河","type":"LOC","description":"四渡赤水战役发生的河流。","aliases":[]}
+{"id":"demo-14","name":"长征精神","type":"THI","description":"在长征中体现的坚定信念、艰苦奋斗和团结协作精神。","aliases":[]}
+{"id":"demo-15","name":"《七律·长征》","type":"DOC","description":"以红军长征为题材的诗作。","aliases":[]}
+{"id":"demo-16","name":"湖北","type":"LOC","description":"刘飞的出生地所在省份。","aliases":[]}
+{"id":"demo-17","name":"夏明翰","type":"PER","description":"","aliases":[]}
+{"id":"demo-18","name":"中共湖南省委","type":"ORG","description":"","aliases":[]}
+{"id":"demo-19","name":"秋收起义","type":"EVT","description":"","aliases":[]}
+{"id":"demo-20","name":"《论持久战》","type":"DOC","description":"","aliases":[]}
+{"id":"demo-21","name":"周恩来","type":"PER","description":"","aliases":[]}
+{"id":"demo-22","name":"井冈山会师","type":"EVT","description":"","aliases":[]}
+{"id":"demo-23","name":"井冈山","type":"LOC","description":"","aliases":[]}
+{"id":"demo-24","name":"八路军","type":"ORG","description":"","aliases":[]}
+{"id":"demo-25","name":"百团大战","type":"EVT","description":"","aliases":[]}
+{"id":"demo-26","name":"延安","type":"LOC","description":"","aliases":[]}
+{"id":"demo-27","name":"彭德怀","type":"PER","description":"","aliases":[]}
+{"id":"demo-28","name":"左权","type":"PER","description":"","aliases":[]}
